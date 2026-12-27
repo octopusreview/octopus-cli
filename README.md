@@ -1,6 +1,6 @@
-# Octopus CLI
+# Mergwell CLI
 
-Command-line interface for [Octopus](https://octopus-review.ai) — AI-powered PR review and codebase intelligence platform.
+Command-line interface for [Mergwell](https://octopus-review.ai) — AI-powered PR review and codebase intelligence platform.
 
 ## Installation
 
@@ -16,7 +16,7 @@ npm install -g @octp/cli
 octopus login
 ```
 
-Opens your browser to authorize the CLI with your Octopus account. Select an organization, approve access, and you're ready to go.
+Opens your browser to authorize the CLI with your Mergwell account. Select an organization, approve access, and you're ready to go.
 
 ### Token Login
 
@@ -24,7 +24,7 @@ Opens your browser to authorize the CLI with your Octopus account. Select an org
 octopus login --token oct_your_api_token
 ```
 
-Use an existing API token (generated from the Octopus dashboard) to authenticate directly.
+Use an existing API token (generated from the Mergwell dashboard) to authenticate directly.
 
 ### Custom API URL
 
@@ -181,7 +181,7 @@ In pipeline mode:
 
 ### `octopus agent watch [path]`
 
-Register a local repository for the Octopus agent. The agent enables real-time codebase search from the Octopus web chat — queries run locally on your machine using ripgrep and Claude CLI.
+Register a local repository for the Mergwell agent. The agent enables real-time codebase search from the Mergwell web chat — queries run locally on your machine using ripgrep and Claude CLI.
 
 ```bash
 # Watch the current directory
@@ -205,7 +205,7 @@ Options:
 
 ### `octopus agent start`
 
-Start the local agent daemon. By default it runs in the background, listening for search requests from the Octopus platform.
+Start the local agent daemon. By default it runs in the background, listening for search requests from the Mergwell platform.
 
 ```bash
 # Start in background (default)
@@ -281,7 +281,7 @@ octopus knowledge remove cm3x1234
 
 ### `octopus skills list`
 
-List available Octopus skills and their install status for Claude Code and Codex.
+List available Mergwell skills and their install status for Claude Code and Codex.
 
 ```
 $ octopus skills list
@@ -292,7 +292,7 @@ $ octopus skills list
 
 ### `octopus skills install`
 
-Install Octopus skills for AI coding agents. By default installs for both Claude Code and Codex.
+Install Mergwell skills for AI coding agents. By default installs for both Claude Code and Codex.
 
 ```bash
 # Install for both Claude Code and Codex
